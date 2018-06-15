@@ -76,3 +76,10 @@ namespace ServiceRunnerTest
 }
 
 ```
+
+4. LogMessages
+
+LogMessage is a static function of the ServiceBaseEx, so you can call it in your service class directly or as
+```
+ServiceBaseEx.LogMessage(string msg);
+```
