@@ -15,3 +15,33 @@ HowTo:
 1. Add assembly to the windows service project
 
 ![Solution](https://github.com/DAVIDSystems/ServiceRunner/blob/master/Images/solution.png)
+
+2. Update the Program.cs file in your service-project
+
+using DigaSystem.ServiceRunner;
+
+namespace ServiceRunnerTest
+{
+    static class Program
+    {
+        /// <summary>
+        /// The main entry point for the application.
+        /// </summary>
+        static void Main(string[] args)        {
+            ServiceBaseEx[] ServicesToRun;
+            ServicesToRun = new ServiceBaseEx[]
+            {
+                new TestService()
+            };
+
+            if (ServiceRunner.RunningAsService)
+            {
+                ServicesToRun.LoadServices();
+            }
+            else
+            {
+                ServicesToRun.StartServices();
+            }
+        }
+    }
+}
