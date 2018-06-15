@@ -11,6 +11,15 @@ If the servicerunner.dll is included in your windows service project you can deb
 Service Runner detects automatically if the application is started as a service or as application. 
 If started under a debugger or as a normal application a windows-gui is displayed which allows to simulate the 'Start' and 'Stop' methods of a windows service. Simply click the 'Start' or 'Stop' Button. The application-dialog consists of a log window, which makes it possible to display logmessages from every point in the code.
 
+Reasons to use such a solution for developing windows services.
+
+* no need to stop a running service, during compile and update.
+=> start, debug and exit the service like any other application
+* pure console output is not appealing to everyone, especially under windows.
+=> direct log-output in a window (Copy and Paste as fromn any other application)
+* give it to others, which can test the service, without need to install a service
+=> just start the service, like a normal application
+=> install it, when the service is tested and everything works as it should !
 
 HowTo:
 
