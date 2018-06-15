@@ -16,7 +16,7 @@ Reasons to use such a solution for developing windows services.
 * no need to stop a running service, during compile and update.
 => start, debug and exit the service like any other application
 * pure console output is not appealing to everyone, especially under windows.
-=> direct log-output in a window (Copy and Paste as fromn any other application)
+=> direct log-output in a window (Copy and Paste as from any other application)
 * give it to others, which can test the service, without need to install a service
 => just start the service, like a normal application
 => install it, when the service is tested and everything works as it should !
