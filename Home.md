@@ -8,7 +8,7 @@ if the servicerunner.dll is included in your windows service project you can deb
 ![Service GUI](https://github.com/DAVIDSystems/ServiceRunner/blob/master/Images/application.png)
 
 Service Runner detects automatically if the application is started as a service or as application. 
-If started under a debugger or as a normal application a windows-gui is displayed which allows to simulate the 'Start' and 'Stop' methods of a windows service. the windows consists of a log windows so it's possible to display logmessages from every point in the code.
+If started under a debugger or as a normal application a windows-gui is displayed which allows to simulate the 'Start' and 'Stop' methods of a windows service. the application-window consists of a log windows so it's possible to display logmessages from every point in the code.
 
 HowTo:
 
