@@ -90,3 +90,4 @@ ServiceBaseEx.LogMessage(string msg);
 * The ServiceRunner projects runs on .NET 4.5
 * The Assembly has no additional dependencies
 * The TestService is set to .NET 4.6.2, but runs also with 4.5
+* The project is inspired by Anderson Imes - ServiceProcess.Helpers
