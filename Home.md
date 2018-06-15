@@ -46,7 +46,7 @@ namespace ServiceRunnerTest
         }
     }
 }
-´´´
+```
 
 3. Inhertit service class from ServiceBaseEx instead of ServiceBase
 ´´´´c#
