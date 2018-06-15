@@ -1,4 +1,4 @@
-Welcome to the ServiceRunner Wiki!
+Welcome to the ServiceRunner Documentation
 
 The ServiceRunner helps to develop and test c# based windows services.
 
