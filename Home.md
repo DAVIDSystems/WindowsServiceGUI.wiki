@@ -13,4 +13,5 @@ If started under a debugger or as a normal application a windows-gui is displaye
 HowTo:
 
 1. Add assembly to the windows service project
+
 ![Solution](https://github.com/DAVIDSystems/ServiceRunner/blob/master/Images/solution.png)
