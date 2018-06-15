@@ -16,7 +16,7 @@ HowTo:
 
 ![Solution](https://github.com/DAVIDSystems/ServiceRunner/blob/master/Images/solution.png)
 
-# 2. Update the Program.cs file in your service-project
+### 2. Update the Program.cs file in your service-project
 
 ```
 using DigaSystem.ServiceRunner;
@@ -48,7 +48,7 @@ namespace ServiceRunnerTest
 }
 ```
 
-# 3. Inhertit service class from ServiceBaseEx instead of ServiceBase
+### 3. Inhertit service class from ServiceBaseEx instead of ServiceBase
 
 ```
 
@@ -77,14 +77,14 @@ namespace ServiceRunnerTest
 
 ```
 
-# 4. LogMessages
+### 4. LogMessages
 
 LogMessage(string msg) is a static function of the ServiceBaseEx, so you can call it in your service class directly or anywhere in your code like:
 ```
 ServiceBaseEx.LogMessage(string msg);
 ```
 
-# 5. System Requirements
+### 5. System Requirements
 
 * The projects are compiled with Visual Studio 2017
 * The ServiceRunner projects runs on .NET 4.5
