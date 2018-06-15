@@ -18,6 +18,7 @@ HowTo:
 
 2. Update the Program.cs file in your service-project
 
+```c#
 using DigaSystem.ServiceRunner;
 
 namespace ServiceRunnerTest
