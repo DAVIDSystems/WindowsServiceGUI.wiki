@@ -18,7 +18,7 @@ HowTo:
 
 2. Update the Program.cs file in your service-project
 
-```c#
+```
 using DigaSystem.ServiceRunner;
 
 namespace ServiceRunnerTest
@@ -49,7 +49,8 @@ namespace ServiceRunnerTest
 ```
 
 3. Inhertit service class from ServiceBaseEx instead of ServiceBase
-´´´´c#
+
+```
 
 using DigaSystem.ServiceRunner;
 
@@ -73,4 +74,5 @@ namespace ServiceRunnerTest
         }   
      }
 }
-´´´´
+
+```
