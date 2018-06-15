@@ -83,4 +83,9 @@ LogMessage(string msg) is a static function of the ServiceBaseEx, so you can cal
 ```
 ServiceBaseEx.LogMessage(string msg);
 ```
-```
+
+5. System Requirements
+
+The projects are compiled with Visual Studio 2017
+The ServiceRunner projects runs on .NET 4.5
+The TestService is set to .NET 4.6.2, but runs also with 4.5
