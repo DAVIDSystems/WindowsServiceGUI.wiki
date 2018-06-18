@@ -97,14 +97,15 @@ ServiceBaseEx.LogMessage(string msg);
 
 ![SysMenu](https://github.com/DAVIDSystems/WindowsServiceGUI/blob/master/Images/systemenu.png)
 
-RunAs:
+### RunAs:
 The GUI is able to install the windows service. If the application is not started as Administrator, you need to restart as Administrator, because this is necessary for installing a service. This can be easily done with the menu-function 'Run as Administrator'.
-Install:
+
+### Install:
 To install the application as service, you need to enter the necessary information. This can be accomplished with the following dialog.
 
 ![Install Dialog](https://github.com/DAVIDSystems/WindowsServiceGUI/blob/master/Images/installdialog.png)
 
-Uninstall:
+### Uninstall:
 you can uninstall the service via the 'uninstall' feature. The following dialog is displayed.
 
 ![Uninstall Dialog](https://github.com/DAVIDSystems/WindowsServiceGUI/blob/master/Images/uninstalldialog.png)
