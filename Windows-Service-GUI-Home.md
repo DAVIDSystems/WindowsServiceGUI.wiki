@@ -3,8 +3,7 @@ Welcome to the WindowsServiceGUI Documentation
 The WindowsServiceGUI helps you to develop, debug and test c# based windows services.
 
 All you have do is, to add a single .NET assembly to you project.
-If the servicerunner.dll is included in your windows service project you can debug and start your service like a normal application. If the service is started as a windows service, no GUI is displayed or executed. The service behaves like normal. 
-
+If the servicerunner.dll is included in your windows service project you can debug and start your service like a normal application. If the service is started as a windows service, no GUI is displayed or executed. The service behaves like normal and is started and stopped by the system. 
 
 ![Service GUI](https://github.com/DAVIDSystems/ServiceRunner/blob/master/Images/application.png)
 
