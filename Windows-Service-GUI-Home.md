@@ -106,7 +106,7 @@ To install the application as service, you need to enter the necessary informati
 ![Install Dialog](https://github.com/DAVIDSystems/WindowsServiceGUI/blob/master/Images/installdialog.png)
 
 ### Uninstall:
-you can uninstall the service via the 'uninstall' feature. The following dialog is displayed.
+you can uninstall the service via the 'uninstall' feature. The following dialog is displayed. The application remembers the servicename on successfull installation, so you don't need to enter it again !
 
 ![Uninstall Dialog](https://github.com/DAVIDSystems/WindowsServiceGUI/blob/master/Images/uninstalldialog.png)
 
